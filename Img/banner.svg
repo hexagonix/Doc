@@ -145,20 +145,4 @@
     <text x="490" y="262" font-family="Jost Medium, Jost, sans-serif" font-weight="500" font-size="138" fill="#E9EDF7">Hexagon<tspan fill="#FF8A1F">ix</tspan></text>
     <text x="496" y="318" font-family="IBM Plex Mono, monospace" font-size="26" fill="#8E9AC0">root@Hexagonix:~#</text>
   </g>
-  <g inkscape:groupmode="layer" inkscape:label="emblema">
-    <g transform="translate(1235 45) scale(1.1)">
-      <polygon points="190,100 145,177.9 55,177.9 10,100 55,22.1 145,22.1" fill="#0A1024" stroke="#FF8A1F" stroke-linejoin="round" stroke-linecap="round" stroke-width="6"/>
-      <polygon points="178,100 139,167.5 61,167.5 22,100 61,32.5 139,32.5" fill="none" stroke="#FF8A1F" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.4"/>
-      <circle cx="44" cy="92" r="1.6" fill="#FF8A1F"/><circle cx="156" cy="108" r="1.6" fill="#FF8A1F"/><circle cx="52" cy="118" r="1" fill="#FF8A1F"/><circle cx="148" cy="80" r="1" fill="#FF8A1F"/><circle cx="140" cy="136" r="1.2" fill="#FF8A1F"/>
-      <g transform="rotate(-15 100 104)"><ellipse cx="100" cy="104" rx="62" ry="17" fill="none" stroke="#FF8A1F" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" stroke-dasharray="3 4"/></g>
-      <path d="M100 58 C113 70 118 82 118 96 L118 132 L82 132 L82 96 C82 82 87 70 100 58 Z M82 110 L70 126 L70 138 L82 132 Z M118 110 L130 126 L130 138 L118 132 Z" fill="#0A1024"/>
-      <path d="M100 58 C113 70 118 82 118 96 L118 132 L82 132 L82 96 C82 82 87 70 100 58 Z" fill="none" stroke="#FF8A1F" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
-      <path d="M82 110 L70 126 L70 138 L82 132 M118 110 L130 126 L130 138 L118 132" fill="none" stroke="#FF8A1F" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
-      <path d="M88 91 L97 100 L88 109" fill="none" stroke="#FF8A1F" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
-      <rect x="100" y="105" width="12" height="5" rx="1" fill="#FF8A1F"/>
-      <path d="M91 137 L109 137 L100 152 Z" fill="#FF8A1F"/>
-      <clipPath id="frente"><rect x="0" y="104" width="200" height="96"/></clipPath>
-      <g transform="rotate(-15 100 104)"><g clip-path="url(#frente)"><ellipse cx="100" cy="104" rx="62" ry="17" fill="none" stroke="#0A1024" stroke-width="7"/><ellipse cx="100" cy="104" rx="62" ry="17" fill="none" stroke="#FF8A1F" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" stroke-dasharray="3 4"/></g></g>
-    </g>
-  </g>
 </svg>
