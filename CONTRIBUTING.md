@@ -43,15 +43,31 @@
 
 Anyone can contribute to Hexagonix, and contributions are welcome and encouraged. As an open source project, the community has the power to improve Hexagonix, in addition to using the code already developed as a basis for other projects, as long as the [software license](LICENSE) is respected.
 
-### Contributor License Agreement
+So far, Hexagonix is a one-person project. Human contributions and discussions are very welcome and preferred.
 
-`Contributors should be aware that any contribution must comply with the [license](LICENSE) and will be released under the license that governs Hexagonix`. For more information, read the license, available in this repository.
+### The spirit of the project
+
+Hexagonix has grown in a human way over the years, written by hand and understood line by line. Contributions should keep it that way.
+
+- The goal is not to build a complex system. Hexagonix tries to modernize old concepts while staying simple, readable and well documented.
+- Clear code is worth more than clever code. Small, well understood changes are better than large rewrites.
+- Explain the why before the how. A good contribution starts from the problem, not from the solution.
+
+### References
+
+Depending on the feature, the references for design decisions are **Version 7 UNIX** and **older BSD systems**. The project is moving towards BSD systems as its main reference, since Version 7 UNIX lacks many concepts that matter for a more modern operating system.
+
+### Before you start
+
+Opening an issue before a pull request is optional, but it makes the review much easier, especially for changes to the kernel, system calls, file formats such as HAPP or the boot loader.
 
 ### Contributing code
 
-You can submit code for any Hexagonix component, using the supported development languages ​​for each component.
+You can submit code for any Hexagonix component, using the supported development languages for each component.
 
-> For code in x86 Assembly:
+- Code, comments and messages are written in English.
+- Comments are short and describe the current behavior. The history of a change belongs in the commit message.
+- When changing what a routine receives or returns in registers, find and update every caller.
 
 Code submitted in x86 Assembly must follow formatting standards to facilitate organization, readability and uniformity with the current code base of the system. Here is a commented code example:
 
@@ -83,7 +99,48 @@ Copyright (c) 2025 Author
 All rights reserved.
 ```
 
-Also, add the name and email in the [authors](AUTHORS) file.
+A complete style guide is being prepared.
+
+### Testing
+
+- Build and test every change in QEMU before opening a pull request.
+- Test the main path, which is booting, logging in, using the shell and switching terminals, besides the area you changed.
+- Changes to disk, video or other hardware should also be tested in VirtualBox or on a real machine.
+- Describe in the pull request what you tested and how.
+
+### Use of artificial intelligence
+
+The use of AI is not forbidden, as long as it is used responsibly and with purpose, as a tool. It is accepted only when:
+
+- You understand every line you submit and can explain it during review.
+- You tested your changes looking for regressions and side effects.
+- You take responsibility for the code, not the tool.
+- You state in the pull request, in an ethical and transparent way, that AI was used and for what.
+
+The generated code cannot bring in code from other projects under licenses incompatible with BSD-3-Clause. Answer review comments in your own words.
+
+### What will not be accepted
+
+- Contributions that add nothing, such as simple comment edits or variable renames with no real purpose.
+- Fake contributions made only to be added to the contributors list.
+- Pull requests that look generated without understanding: large, generic or untested.
+- Prejudiced terms of any kind, in code, comments, documentation or discussions. Use, for example, manager/subsidiary instead of master/slave.
+
+### Commits and pull requests
+
+- One subject per commit, with a descriptive message in English.
+- The pull request explains the problem, the solution and the tests done.
+- Update the documentation and manual pages together with the code.
+
+### Contributor License Agreement
+
+**Contributors should be aware that any contribution must comply with the [license](LICENSE) and will be released under the license that governs Hexagonix.** For more information, read the license, available in this repository.
+
+Add your name and email to the [authors](AUTHORS) file, and your details to the [credits](CREDITS) file.
+
+### Code of conduct
+
+Participation in the project follows the [code of conduct](CODE_OF_CONDUCT.md).
 
 </div>
 
@@ -111,15 +168,31 @@ Also, add the name and email in the [authors](AUTHORS) file.
 
 Qualquer pessoa pode contribuir com o Hexagonix, e essas contribuições são desejadas e incentivadas. Como projeto de código aberto, a comunidade tem o poder de melhorar o Hexagonix, além de utilizar o código já desenvolvido como base de outros projetos, desde que respeitada a [licença de software](LICENSE).
 
-### Contrato de licença do colaborador
+Até o momento, o Hexagonix é um projeto de uma pessoa só. Contribuições e discussões humanas são muito bem-vindas e preferenciais.
 
-`Os colaboradores devem estar cientes que qualquer contribuição deve respeitar a [licença](LICENSE) e serão liberadas sob a licença que governa o Hexagonix`. Para mais informações, leia a licença, disponível neste repositório. 
+### O espírito do projeto
+
+O Hexagonix vem crescendo de forma humana ao longo dos anos, escrito à mão e entendido linha por linha. As contribuições devem manter isso.
+
+- O objetivo não é construir um sistema complexo. O Hexagonix tenta modernizar conceitos antigos sem deixar de ser simples, legível e bem documentado.
+- Código claro vale mais que código esperto. Mudanças pequenas e bem entendidas são melhores que grandes reescritas.
+- Explique o porquê antes do como. Uma boa contribuição começa pelo problema, não pela solução.
+
+### Referências
+
+A depender da funcionalidade, as referências para decisões de design são o **Version 7 UNIX** e **sistemas BSD mais antigos**. O projeto está migrando para os sistemas BSD como referência principal, já que o Version 7 UNIX não tem muitos conceitos importantes para um sistema operacional mais moderno.
+
+### Antes de começar
+
+Abrir uma issue antes do pull request é opcional, mas facilita muito a revisão, principalmente em mudanças no kernel, nas chamadas de sistema, em formatos de arquivo como o HAPP ou no carregador de inicialização.
 
 ### Contribuindo com código
 
-Você pode submeter código para qualquer componente do Hexagonix, utilizando as linguagens suportadas para o desenvolvimento de cada um deles. 
+Você pode submeter código para qualquer componente do Hexagonix, utilizando as linguagens suportadas para o desenvolvimento de cada um deles.
 
-> Para código em Assembly x86:
+- Código, comentários e mensagens são escritos em inglês.
+- Comentários são curtos e descrevem o comportamento atual. O histórico de uma mudança fica na mensagem de commit.
+- Ao mudar o que uma rotina recebe ou devolve em registradores, procure e ajuste todos os chamadores.
 
 O código submetido em Assembly x86 deve seguir normas de formatação para facilitar a organização, legibilidade e uniformidade com a base de código atual do sistema. Para isso, aqui vai um exemplo de código comentado:
 
@@ -151,6 +224,47 @@ Copyright (c) 2025 Autor
 Todos os direitos reservados.
 ```
 
-Além disso, adicione o nome e email no arquivo de [autores](AUTHORS).
+Um guia de estilo completo está sendo preparado.
+
+### Testes
+
+- Construa e teste toda mudança no QEMU antes de abrir o pull request.
+- Teste o caminho principal, que é inicializar, fazer login, usar o shell e trocar de terminal, além da área alterada.
+- Mudanças em disco, vídeo ou outro hardware devem ser testadas também no VirtualBox ou numa máquina real.
+- Descreva no pull request o que foi testado e como.
+
+### Uso de inteligência artificial
+
+O uso de IA não é proibido, desde que seja feito com responsabilidade e propósito, como uma ferramenta. Ele só é aceito quando:
+
+- Você entende cada linha enviada e consegue explicá-la na revisão.
+- Você testou as alterações em busca de regressões e efeitos colaterais.
+- A responsabilidade pelo código é sua, não da ferramenta.
+- Você informa no pull request, de forma ética e transparente, que usou IA e para quê.
+
+O código gerado não pode trazer trechos de outros projetos com licença incompatível com a BSD-3-Clause. Responda às revisões com as suas próprias palavras.
+
+### O que não será aceito
+
+- Contribuições que não agregam, como alterações simples em comentários ou renomeação de variáveis sem propósito real.
+- Contribuições falsas, feitas só para entrar na lista de contribuidores.
+- Pull requests que pareçam gerados sem compreensão: grandes, genéricos ou sem testes.
+- Termos preconceituosos de qualquer tipo, no código, nos comentários, na documentação ou nas discussões. Use, por exemplo, manager/subsidiary em vez de master/slave.
+
+### Commits e pull requests
+
+- Um assunto por commit, com mensagem descritiva em inglês.
+- O pull request explica o problema, a solução e os testes feitos.
+- Atualize a documentação e as páginas de manual junto com o código.
+
+### Contrato de licença do colaborador
+
+**Os colaboradores devem estar cientes de que qualquer contribuição deve respeitar a [licença](LICENSE) e será liberada sob a licença que governa o Hexagonix.** Para mais informações, leia a licença, disponível neste repositório.
+
+Adicione o seu nome e email no arquivo de [autores](AUTHORS), e os seus dados no arquivo de [créditos](CREDITS).
+
+### Código de conduta
+
+A participação no projeto segue o [código de conduta](CODE_OF_CONDUCT.md).
 
 </div>
