@@ -110,7 +110,7 @@ A complete style guide is being prepared.
 
 ### Use of artificial intelligence
 
-The use of AI is not forbidden, as long as it is used responsibly and with purpose, as a tool. It is accepted only when:
+Hexagonix has been actively developed since 2014, and it even reuses code its author has been writing since 2012. Most of the system was built before AI tools existed, written and reviewed by hand. Still, AI is a tool, and its use is not forbidden, as long as it is used responsibly and with purpose. It is accepted only when:
 
 - You understand every line you submit and can explain it during review.
 - You tested your changes looking for regressions and side effects.
@@ -235,7 +235,7 @@ Um guia de estilo completo está sendo preparado.
 
 ### Uso de inteligência artificial
 
-O uso de IA não é proibido, desde que seja feito com responsabilidade e propósito, como uma ferramenta. Ele só é aceito quando:
+O Hexagonix é desenvolvido ativamente desde 2014 e reaproveita até código que o autor escreve desde 2012. A maior parte do sistema nasceu antes de existirem ferramentas de IA, escrita e revisada à mão. Ainda assim, a IA é uma ferramenta, e o seu uso não é proibido, desde que seja feito com responsabilidade e propósito. Ele só é aceito quando:
 
 - Você entende cada linha enviada e consegue explicá-la na revisão.
 - Você testou as alterações em busca de regressões e efeitos colaterais.
